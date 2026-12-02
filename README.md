@@ -168,5 +168,7 @@ http://127.0.0.1:5000/
 GitHub: [srisoumya977-crypto](https://github.com/srisoumya977-crypto)
 
 ---
+<img width="1872" height="860" alt="image" src="https://github.com/user-attachments/assets/166cc872-f1ed-4e0d-9ebf-ec4b1144bd9a" />
+
 
 *This project is developed as a learning project to explore data science, machine learning, classification algorithms, and web application development.*
